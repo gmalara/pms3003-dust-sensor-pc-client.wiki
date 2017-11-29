@@ -4,7 +4,7 @@ Beside the software to print the data in terminal, the project contains a guide 
 and install needed drivers.
 
 
-Needed components:
+# Needed components:
 * hardware:
 	PMS3003 device
 	uart-usb converter: output power 5V, signals @ 3.3V
@@ -18,7 +18,7 @@ Needed components:
 
 
 
-Hardware connection schema:
+# Hardware connection schema:
 
 * connect PMS3003 pin1 to usb-uart 5v pin
 * connect PMS3003 pin2 to usb-uart ground pin
@@ -27,14 +27,14 @@ Hardware connection schema:
 ![](usbttl.jpg)
 
 
-Software installation procedure:
+# Software installation procedure:
 * Install vc_redist.x86.exe from Install folder (or another version of Visual Studio Redist from Microsoft)
 * Plugin usb-uart to USB port and apply the driver to usb-uart device using zadig-2.3.exe from Install folder  
 
 
 
 
-AirQualityMonitor build procedure:
+# AirQualityMonitor build procedure:
 * Open VS2017.sln or VS2013.sln solution.
 * Build All to build Libusb and AirQualityMonitor(executable PC measurement client)
 
