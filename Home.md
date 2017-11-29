@@ -1,4 +1,4 @@
-The purpose of this software is to make measurements reader on pc side to get the data from 
+The purpose of this project is to make measurements reader application on pc side to get the data from 
 air quality sensor. The sensor is supposed to be connected via uart-usb converter.
 Beside the software to print the data in terminal, the project contains a guide how to connect the hardware
 and install needed drivers.
