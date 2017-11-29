@@ -24,7 +24,7 @@ Hardware connection schema:
 * connect PMS3003 pin2 to usb-uart ground pin
 * connect PMS3003 pin5 to usb-uart Rx pin
 ![](pin_desc.jpg)
-
+![](usbttl.jpg)
 
 
 Software installation procedure:
